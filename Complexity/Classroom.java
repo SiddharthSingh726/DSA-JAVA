@@ -1,6 +1,6 @@
 package Complexity;
 
-public class Classroom {
+public class ClassRoom {
     public static void main(String[] args) {
         int n = 10;  // Number of Students
         int steps = 0;  // Steps taken to reach the final state
